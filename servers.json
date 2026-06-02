@@ -1,0 +1,17 @@
+{
+    "Servers": {
+        "1": {
+            "Name": "SMS PostgreSQL Database",
+            "Group": "Servers",
+            "Host": "db",
+            "Port": 5432,
+            "MaintenanceDB": "studentdb",
+            "Username": "postgres",
+            "Password": "postgres",
+            "SSLMode": "prefer",
+            "PassExecCmd": "",
+            "PassFile": "",
+            "KerberosAuthentication": false
+        }
+    }
+}
